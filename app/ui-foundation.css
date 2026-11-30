@@ -30,3 +30,7 @@ html[lang="ar"] body :where(input,textarea){text-align:start}
   html{scroll-behavior:auto!important}
   body :where(*,*::before,*::after){scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+/* Readable kickers on privacy, parent and account cards (were rendering near-invisible). */
+.privacyCard>small,.parentCard>small,.accountCard>small{color:#8f3654!important;opacity:1!important;font-size:.78rem!important}
+.privacyPage .authLang,.parentPage .authLang,.accountPage .authLang{background:#f0e4da;border:1px solid rgba(32,49,40,.25);color:#203128;padding:.5rem .75rem;font-weight:800;cursor:pointer}
