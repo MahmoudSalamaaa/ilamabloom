@@ -50,3 +50,5 @@
 .page button{font-family:inherit}
 .page button[class*="active"],.page button[class*="Active"],.page button[aria-pressed="true"]{background:#8F435B!important;color:#fff!important;border-color:#8F435B!important}
 .page button:focus-visible,.page a:focus-visible,.page input:focus-visible,.page textarea:focus-visible,.page select:focus-visible{outline-color:#F2C7C2!important}
+
+.page .result>strong,.page .result>strong i,.page .result h2{color:#fff!important}
