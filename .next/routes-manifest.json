@@ -1,0 +1,413 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/n",
+      "destination": "/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/n(?:/)?$"
+    },
+    {
+      "source": "/n/:path*",
+      "destination": "/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/n(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))?(?:/)?$"
+    },
+    {
+      "source": "/nourio",
+      "destination": "/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/nourio(?:/)?$"
+    },
+    {
+      "source": "/nourio/:path*",
+      "destination": "/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/nourio(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))?(?:/)?$"
+    }
+  ],
+  "headers": [],
+  "onMatchHeaders": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [
+      {
+        "source": "/api/auth/:path*/",
+        "destination": "/api/auth/:path*",
+        "regex": "^/api/auth(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))?/(?:/)?$"
+      },
+      {
+        "source": "/explore",
+        "destination": "/",
+        "regex": "^/explore(?:/)?$"
+      },
+      {
+        "source": "/life-stages",
+        "destination": "/",
+        "regex": "^/life-stages(?:/)?$"
+      },
+      {
+        "source": "/mental-health-nutrition",
+        "destination": "/",
+        "regex": "^/mental-health-nutrition(?:/)?$"
+      },
+      {
+        "source": "/kids",
+        "destination": "/",
+        "regex": "^/kids(?:/)?$"
+      },
+      {
+        "source": "/everyday",
+        "destination": "/",
+        "regex": "^/everyday(?:/)?$"
+      },
+      {
+        "source": "/weekly-bloom",
+        "destination": "/",
+        "regex": "^/weekly-bloom(?:/)?$"
+      },
+      {
+        "source": "/easy-mode",
+        "destination": "/",
+        "regex": "^/easy-mode(?:/)?$"
+      },
+      {
+        "source": "/food-lens",
+        "destination": "/",
+        "regex": "^/food-lens(?:/)?$"
+      },
+      {
+        "source": "/food-atlas",
+        "destination": "/",
+        "regex": "^/food-atlas(?:/)?$"
+      },
+      {
+        "source": "/quick-log",
+        "destination": "/",
+        "regex": "^/quick-log(?:/)?$"
+      },
+      {
+        "source": "/journal",
+        "destination": "/",
+        "regex": "^/journal(?:/)?$"
+      },
+      {
+        "source": "/visit-prep",
+        "destination": "/",
+        "regex": "^/visit-prep(?:/)?$"
+      },
+      {
+        "source": "/about",
+        "destination": "/",
+        "regex": "^/about(?:/)?$"
+      },
+      {
+        "source": "/privacy",
+        "destination": "/",
+        "regex": "^/privacy(?:/)?$"
+      },
+      {
+        "source": "/sitemap",
+        "destination": "/",
+        "regex": "^/sitemap(?:/)?$"
+      }
+    ],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/api/auth/[...path]",
+      "regex": "^/api/auth/(.+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPpath": "nxtPpath"
+      },
+      "namedRegex": "^/api/auth/(?<nxtPpath>.+?)(?:/)?$"
+    },
+    {
+      "page": "/auth/[path]",
+      "regex": "^/auth/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPpath": "nxtPpath"
+      },
+      "namedRegex": "^/auth/(?<nxtPpath>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/study/topics/[id]",
+      "regex": "^/study/topics/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/study/topics/(?<nxtPid>[^/]+?)(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/account",
+      "regex": "^/account(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/account(?:/)?$"
+    },
+    {
+      "page": "/admin",
+      "regex": "^/admin(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin(?:/)?$"
+    },
+    {
+      "page": "/admin/registrations",
+      "regex": "^/admin/registrations(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/registrations(?:/)?$"
+    },
+    {
+      "page": "/api/admin/foods",
+      "regex": "^/api/admin/foods(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/admin/foods(?:/)?$"
+    },
+    {
+      "page": "/api/admin/registrations",
+      "regex": "^/api/admin/registrations(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/admin/registrations(?:/)?$"
+    },
+    {
+      "page": "/api/analytics",
+      "regex": "^/api/analytics(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/analytics(?:/)?$"
+    },
+    {
+      "page": "/api/care",
+      "regex": "^/api/care(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/care(?:/)?$"
+    },
+    {
+      "page": "/api/child-profile",
+      "regex": "^/api/child\\-profile(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/child\\-profile(?:/)?$"
+    },
+    {
+      "page": "/api/entries",
+      "regex": "^/api/entries(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/entries(?:/)?$"
+    },
+    {
+      "page": "/api/family",
+      "regex": "^/api/family(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/family(?:/)?$"
+    },
+    {
+      "page": "/api/foods",
+      "regex": "^/api/foods(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/foods(?:/)?$"
+    },
+    {
+      "page": "/api/learning-games",
+      "regex": "^/api/learning\\-games(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/learning\\-games(?:/)?$"
+    },
+    {
+      "page": "/api/learning-guides",
+      "regex": "^/api/learning\\-guides(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/learning\\-guides(?:/)?$"
+    },
+    {
+      "page": "/api/learning-missions",
+      "regex": "^/api/learning\\-missions(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/learning\\-missions(?:/)?$"
+    },
+    {
+      "page": "/api/profile",
+      "regex": "^/api/profile(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/profile(?:/)?$"
+    },
+    {
+      "page": "/api/progress",
+      "regex": "^/api/progress(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/progress(?:/)?$"
+    },
+    {
+      "page": "/api/registration",
+      "regex": "^/api/registration(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/registration(?:/)?$"
+    },
+    {
+      "page": "/auth",
+      "regex": "^/auth(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/auth(?:/)?$"
+    },
+    {
+      "page": "/auth/reset-password",
+      "regex": "^/auth/reset\\-password(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/auth/reset\\-password(?:/)?$"
+    },
+    {
+      "page": "/card",
+      "regex": "^/card(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/card(?:/)?$"
+    },
+    {
+      "page": "/dina",
+      "regex": "^/dina(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dina(?:/)?$"
+    },
+    {
+      "page": "/explore",
+      "regex": "^/explore(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/explore(?:/)?$"
+    },
+    {
+      "page": "/favicon.ico",
+      "regex": "^/favicon\\.ico(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/favicon\\.ico(?:/)?$"
+    },
+    {
+      "page": "/food-atlas",
+      "regex": "^/food\\-atlas(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/food\\-atlas(?:/)?$"
+    },
+    {
+      "page": "/gifts",
+      "regex": "^/gifts(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/gifts(?:/)?$"
+    },
+    {
+      "page": "/icon.svg",
+      "regex": "^/icon\\.svg(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/icon\\.svg(?:/)?$"
+    },
+    {
+      "page": "/journal",
+      "regex": "^/journal(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/journal(?:/)?$"
+    },
+    {
+      "page": "/kids",
+      "regex": "^/kids(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/kids(?:/)?$"
+    },
+    {
+      "page": "/lens",
+      "regex": "^/lens(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/lens(?:/)?$"
+    },
+    {
+      "page": "/manifest.webmanifest",
+      "regex": "^/manifest\\.webmanifest(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/manifest\\.webmanifest(?:/)?$"
+    },
+    {
+      "page": "/nourio",
+      "regex": "^/nourio(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/nourio(?:/)?$"
+    },
+    {
+      "page": "/parent",
+      "regex": "^/parent(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/parent(?:/)?$"
+    },
+    {
+      "page": "/privacy",
+      "regex": "^/privacy(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/privacy(?:/)?$"
+    },
+    {
+      "page": "/robots.txt",
+      "regex": "^/robots\\.txt(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/robots\\.txt(?:/)?$"
+    },
+    {
+      "page": "/sitemap.xml",
+      "regex": "^/sitemap\\.xml(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/sitemap\\.xml(?:/)?$"
+    },
+    {
+      "page": "/study",
+      "regex": "^/study(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/study(?:/)?$"
+    },
+    {
+      "page": "/study/topics",
+      "regex": "^/study/topics(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/study/topics(?:/)?$"
+    },
+    {
+      "page": "/visit",
+      "regex": "^/visit(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/visit(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}
