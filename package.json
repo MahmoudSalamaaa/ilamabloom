@@ -28,5 +28,9 @@
     "@types/react-dom": "^19",
     "typescript": "^5"
   },
-  "ilamaDeployRevision": "2026-10-02-v5-contextual-editorial-design"
+  "ilamaDeployRevision": "2026-10-02-v5-contextual-editorial-design",
+  "overrides": {
+    "@better-auth/core": "1.7.29",
+    "@better-auth/telemetry": "1.7.29"
+  }
 }
