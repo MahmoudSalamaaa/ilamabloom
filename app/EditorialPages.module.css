@@ -52,3 +52,11 @@
 .page button:focus-visible,.page a:focus-visible,.page input:focus-visible,.page textarea:focus-visible,.page select:focus-visible{outline-color:#F2C7C2!important}
 
 .page .result>strong,.page .result>strong i,.page .result h2{color:#fff!important}
+
+/* Small labels follow their surface's ink, rather than legacy footer colors. */
+.page small{color:inherit!important}
+.easySafety b{color:inherit!important}
+.range button{color:var(--ink)}
+.range button.active{color:#fff}
+.easySafety p,.stats b{color:inherit!important}
+.bridge h2{color:inherit!important}

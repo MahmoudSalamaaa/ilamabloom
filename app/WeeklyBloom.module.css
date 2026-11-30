@@ -40,3 +40,7 @@
 @media(max-width:560px){.page{padding:44px 16px}.page h1{max-width:12ch;font-size:clamp(46px,14vw,62px)}.page header>span{font-size:16px}.totals{grid-template-columns:1fr}.totals article+article{border-inline-start:0;border-top:1px solid var(--line)}.grid{grid-template-columns:1fr}.grid article,.grid article:nth-child(2n){min-height:0;padding:24px 20px;border-inline-end:0}.grid h2{margin-top:24px}.wellbeing>div{grid-template-columns:1fr}.reflect button{width:100%}}
 @media(prefers-reduced-motion:reduce){.page *{scroll-behavior:auto!important;transition-duration:0.01ms!important;animation-duration:0.01ms!important}}
 
+
+/* Override the legacy global light-small-text rule on both light and dark cards. */
+.page small{color:inherit!important}
+.page aside h2{color:var(--paper)}

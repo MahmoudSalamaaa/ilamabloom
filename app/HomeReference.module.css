@@ -198,3 +198,10 @@
 }
 
 @media(max-width:720px){.page .approachTop h2,.approachTop h2{white-space:normal!important;overflow-wrap:break-word;max-width:100%}}
+
+/* Light card labels must not inherit the global footer's pale ink. */
+.cardBody small{color:var(--ink-soft)!important}
+.cardBody i,.approachTop aside button{color:#9a435c}
+.atlasCopy h2{color:#fff}
+.approachTop .eyebrow,.closing .eyebrow{color:#9a435c}
+.atlasCopy .eyebrow{color:#fff}
