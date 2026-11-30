@@ -8,7 +8,8 @@ const atlas = read("app/FoodAtlasLive.tsx");
 const adminUi = read("app/admin/page.tsx");
 
 test("food edits do not auto-approve content", () => {
-  assert.match(admin, /VALUES \(\$\{id\}.*NULL,NULL\)/s);
+  assert.match(admin, /reviewed_at,reviewed_by,last_edited_by,review_status\) VALUES/);
+  assert.match(admin, /NULL,NULL,\$\{u\.email\},'draft'\)/);
   assert.match(admin, /reviewed_at=NULL,reviewed_by=NULL/);
   assert.doesNotMatch(admin, /reviewed_at=now\(\)/);
 });
@@ -33,4 +34,10 @@ test("admin validates food identifiers and confidence values", () => {
   assert.match(admin, /\^\[a-z0-9\]/);
   assert.match(admin, /\["estimated","variable","label"\]\.includes\(confidence\)/);
   assert.match(admin, /Invalid confidence level/);
+});
+
+test("food edits retain author attribution and reset review state", () => {
+  assert.match(admin, /last_edited_by=\$\{u\.email\}/);
+  assert.match(admin, /review_status=\x27draft\x27/);
+  assert.match(admin, /ADD COLUMN IF NOT EXISTS last_edited_by/);
 });
