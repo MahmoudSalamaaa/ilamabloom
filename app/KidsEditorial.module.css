@@ -75,3 +75,5 @@
 .gameTabs button.active small{color:#e8efe9!important}
 .hero:before{left:40%;top:7%}
 @media(min-width:901px){.game{align-items:start}.game>.journeyNote{align-self:center}.game>.gameTabs{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));overflow:visible}.game>.gameTabs button{flex:none;min-height:130px}.game>.builder{grid-column:1/-1}}
+.atlasBridge .kicker{color:#704432}
+.groups p{color:#4c5f54}

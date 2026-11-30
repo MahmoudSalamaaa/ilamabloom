@@ -43,3 +43,4 @@
 
 /* Override the legacy global light-small-text rule on both light and dark cards. */
 .page small{color:inherit!important}
+.page aside h2{color:var(--paper)}
