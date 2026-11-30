@@ -43,3 +43,6 @@ html[lang="ar"] body :where(input,textarea){text-align:start}
 .authForm h1{margin-top:2.9rem!important}
 
 .dina-card .portrait-inner{overflow:hidden}.dina-card .portrait-inner img{width:100%;height:100%;object-fit:cover;object-position:center 20%;border-radius:50%;display:block}
+/* RTL: keep the consent banner centered (admin.css sets right:1rem, which wins when dir=rtl) and the brand wordmark in reading order. */
+.analyticsConsent{right:auto!important;left:50%!important}
+.authBrand{direction:ltr;unicode-bidi:isolate}

@@ -7,3 +7,7 @@
 /* Keep the first editorial headline clear of the fixed consent surface. */
 .hero h1{max-width:14ch;font-size:clamp(3.8rem,7vw,7rem);line-height:.86}
 @media(max-width:800px){.hero h1{max-width:14ch;font-size:clamp(3rem,12vw,4.8rem);line-height:.92}}
+
+/* Section indices are a single label, even in narrow mobile gutters. */
+.pregnancy>header>span{white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(max-width:800px){.pregnancy>header{grid-template-columns:64px minmax(0,1fr);column-gap:8px}}
