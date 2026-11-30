@@ -2012,7 +2012,7 @@ main[lang="en"] :where(input,textarea,select,button){font-family:"Lora",Georgia,
   gap: 20px;
   align-items: center;
   margin-top: 34px;
-  padding: 14px 0 18px;
+  padding-block: 14px 18px;
   border-top: 1px solid rgba(255,255,255,.16);
   color: #cdd8d2;
   font: 600 9px/1.35 "DM Sans", Arial, sans-serif;
