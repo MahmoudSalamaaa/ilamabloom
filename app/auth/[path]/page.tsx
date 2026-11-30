@@ -1,3 +1,4 @@
+import "../auth.css";
 import {authViewPaths} from "@neondatabase/auth-ui/server";
 import {AuthClient} from "../AuthClient";
 export const dynamicParams=false;
