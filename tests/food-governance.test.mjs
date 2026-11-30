@@ -24,10 +24,10 @@ test("fallback source is explicit and not cached", () => {
   assert.match(atlas, /data\.source==="database"\?"database":"fallback"/);
   assert.match(atlas, /dataSource==="fallback"/);
 });
-test("food review status is transparent and reviewer attribution is metadata", () => {
+test("unreviewed items are labeled in both languages", () => {
   assert.match(atlas, /غير معتمد علميًا/);
   assert.match(atlas, /not independently reviewed/);
-  assert.match(adminUi, /تم حفظ المرجع وتسجيل المراجع/);
+  assert.match(adminUi, /يلزم اعتماد مستقل/);
 });
 
 test("admin validates food identifiers and confidence values", () => {

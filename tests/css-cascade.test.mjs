@@ -25,7 +25,7 @@ test("new design tokens never shadow legacy variables",()=>{
 });
 test("shared foundation loads after existing styles",()=>{
   const imports=[...layout.matchAll(/import\s+["']\.\/([^"']+\.css)["']/g)].map(x=>x[1]);
-  assert.deepEqual(imports.slice(0,3),["system.css","globals.css","ui-foundation.css"]);
+  assert.deepEqual(imports.slice(0,4),["ilama-brand-refresh.css","system.css","globals.css","ui-foundation.css"]);
 });
 test("new CSS avoids !important except reduced-motion accessibility",()=>{
   const at=foundation.indexOf("@media(prefers-reduced-motion:reduce)");
