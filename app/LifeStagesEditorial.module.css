@@ -13,3 +13,4 @@
 @media(max-width:800px){.pregnancy>header{grid-template-columns:64px minmax(0,1fr);column-gap:8px}}
 .lactation h2 em{color:#efb8c9}
 .lactation p{color:var(--paper)!important}
+.lactation h2,.lactation h3,.lactation strong{color:var(--paper)!important}
