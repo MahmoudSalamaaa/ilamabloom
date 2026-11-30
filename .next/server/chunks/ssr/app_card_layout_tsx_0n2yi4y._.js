@@ -1,3 +1,0 @@
-module.exports=[21066,a=>{"use strict";a.s(["default",0,function({children:a}){return a},"metadata",0,{title:"Dr. Dina Hassan — Ilama Bloom",description:"Digital contact card for Dr. Dina Hassan, Pediatrician & Clinical Nutritionist and founder of Ilama Bloom.",alternates:{canonical:"https://www.ilamabloom.com/card"},openGraph:{title:"Dr. Dina Hassan — Ilama Bloom",description:"Pediatrician & Clinical Nutritionist · Founder, Ilama Bloom",url:"https://www.ilamabloom.com/card",siteName:"Ilama Bloom",type:"profile"},twitter:{card:"summary",title:"Dr. Dina Hassan — Ilama Bloom",description:"Pediatrician & Clinical Nutritionist · Founder, Ilama Bloom"}}])},7856,function(a){a.n(a.i(21066))}];
-
-//# sourceMappingURL=app_card_layout_tsx_0n2yi4y._.js.map
