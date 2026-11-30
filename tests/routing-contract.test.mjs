@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 const read=path=>readFileSync(new URL("../"+path,import.meta.url),"utf8");
-const app=read("app/page.tsx");
+const app=read("app/HomeApp.tsx");
 const config=read("next.config.ts");
 
 test("public route rewrites keep the existing client-side view mapping",()=>{
