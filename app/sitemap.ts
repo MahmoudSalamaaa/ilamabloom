@@ -1,15 +1,9 @@
 const base="https://www.ilamabloom.com";
+// Only URLs that answer 200 on their own. /explore, /food-atlas, /journal, /visit, /kids and /lens
+// redirect to hash routes on the home page, /study needs sign-in, and /about serves the home page.
 const publicRoutes=[
   ["", "weekly", 1],
-  ["/study", "weekly", .95],
-  ["/explore", "weekly", .8],
-  ["/food-atlas", "weekly", .8],
-  ["/journal", "daily", .7],
-  ["/visit", "weekly", .7],
-  ["/kids", "weekly", .7],
-  ["/lens", "monthly", .6],
   ["/privacy", "monthly", .4],
-  ["/about", "monthly", .4],
 ] as const;
 
 export default function sitemap(){
