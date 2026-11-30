@@ -36,3 +36,8 @@ html[lang="ar"] body :where(input,textarea){text-align:start}
 .privacyPage .authLang,.parentPage .authLang,.accountPage .authLang{background:#f0e4da;border:1px solid rgba(32,49,40,.25);color:#203128;padding:.5rem .75rem;font-weight:800;cursor:pointer}
 /* /dina action detail lines were pale text on pale tiles */
 .dina-card .action small{color:#33503f!important;opacity:1!important}.dina-card .action.save small{color:#fff!important}
+
+/* Consent text was low-contrast grey on green; keep it readable. */
+.analyticsConsent p{color:#f6efe6!important;opacity:1!important}
+/* Language button must not overlap the sign-in heading (worst in Arabic, where it sits on the heading side). */
+.authForm h1{margin-top:2.9rem!important}
