@@ -1,7 +1,0 @@
-User-Agent: *
-Allow: /
-Disallow: /account
-Disallow: /parent
-Disallow: /auth/
-
-Sitemap: https://www.ilamabloom.com/sitemap.xml

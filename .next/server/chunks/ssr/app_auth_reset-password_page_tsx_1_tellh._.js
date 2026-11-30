@@ -1,3 +1,0 @@
-module.exports=[93291,a=>{"use strict";var b=a.i(87924),c=a.i(72131);a.i(90023),a.s(["default",0,function(){let[a,d]=(0,c.useState)(""),[e,f]=(0,c.useState)(!1),[g,h]=(0,c.useState)("");return(0,b.jsx)("main",{className:"authPage",children:(0,b.jsxs)("section",{className:"authCard",children:[(0,b.jsx)("img",{src:"/ilama-bloom-logo.svg",alt:"ILAMA BLOOM"}),(0,b.jsx)("p",{children:"SECURE ACCOUNT ACTIVATION"}),(0,b.jsx)("h1",{children:"Set your password."}),(0,b.jsx)("p",{children:"This activation link is missing or expired. Ask the administration to send a new one."}),(0,b.jsx)("p",{role:"status",children:g}),(0,b.jsx)("a",{href:"/auth/sign-in",children:"Back to sign in"})]})})}])}];
-
-//# sourceMappingURL=app_auth_reset-password_page_tsx_1_tellh._.js.map
