@@ -4,3 +4,5 @@
 
 /* Small labels follow their surface's ink, including the dark budget panel. */
 .page small{color:inherit!important}
+.budgetCopy h2,.budgetCopy p,.budgetCopy label{color:#fff!important}
+.budgetCopy h2 em{color:#efb8c9!important}

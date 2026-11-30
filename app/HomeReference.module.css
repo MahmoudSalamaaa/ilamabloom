@@ -203,3 +203,5 @@
 .cardBody small{color:var(--ink-soft)!important}
 .cardBody i,.approachTop aside button{color:#9a435c}
 .atlasCopy h2{color:#fff}
+.approachTop .eyebrow,.closing .eyebrow{color:#9a435c}
+.atlasCopy .eyebrow{color:#fff}
